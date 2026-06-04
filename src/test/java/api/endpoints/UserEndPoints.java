@@ -1,6 +1,7 @@
 package api.endpoints;
 
 import api.payload.user.CreateUserDTO;
+import api.payload.user.DDTestUser;
 import api.payload.user.UpdateUserDTO;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -10,6 +11,16 @@ import static io.restassured.RestAssured.*;
 public class UserEndPoints {
 
     public static Response createUser(CreateUserDTO payload) {
+        Response response = given()
+                .contentType(ContentType.JSON)
+                .accept(ContentType.JSON)
+                .body(payload)
+                .when()
+                .post(Routes.USER_POST_URL);
+        return response;
+    }
+
+    public static Response createUser(DDTestUser payload) {
         Response response = given()
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON)
