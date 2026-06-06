@@ -8,7 +8,8 @@
 
     <test thread-count="5" name="PetTests">
         <classes>
-            <class name="api.test.UserTest"/>
+<!--            <class name="api.test.UserTest"/>-->
+            <class name="api.test.TestUserWithPropertiesFile"/>
 <!--            <class name="api.test.DDTest"/>-->
         </classes>
     </test>

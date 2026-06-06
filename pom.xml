@@ -14,6 +14,39 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <rest.assured.version>5.5.6</rest.assured.version>
     </properties>
+    <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>3.2.5</version>
+                    <configuration>
+                        <argLine>
+                            -Dfile.encoding=UTF-8
+                            -Duser.language=en
+                            -Duser.country=US
+                        </argLine>
+
+                        <suiteXmlFiles>
+                            <suiteXmlFile>
+                                testng.xml
+                            </suiteXmlFile>
+                        </suiteXmlFiles>
+                    </configuration>
+                </plugin>
+
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>3.15.0</version>
+<!--                    <configuration>-->
+<!--                        <source>${maven.compiler.source}</source>-->
+<!--                        <target>${maven.compiler.target}</target>-->
+<!--                    </configuration>-->
+                </plugin>
+            </plugins>
+    </build>
+
 
     <dependencies>
         <dependency>
@@ -59,7 +92,7 @@
         <dependency>
             <groupId>com.aventstack</groupId>
             <artifactId>extentreports</artifactId>
-            <version>5.1.2</version>
+            <version>5.0.9</version>
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
@@ -86,12 +119,12 @@
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-api</artifactId>
-            <version>2.12.4</version>
+            <version>2.24.3</version>
         </dependency>
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-core</artifactId>
-            <version>2.12.4</version>
+            <version>2.24.3</version>
         </dependency>
 
     </dependencies>
