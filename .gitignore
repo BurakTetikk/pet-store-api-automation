@@ -7,6 +7,9 @@ target/
 ### IntelliJ IDEA ###
 .idea
 
+reports
+logs
+
 ### Eclipse ###
 .apt_generated
 .classpath
